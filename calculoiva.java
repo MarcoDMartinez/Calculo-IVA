@@ -7,6 +7,8 @@ public class calculoiva {
         double producto1, producto2, producto3, total, pretotal;
         Scanner scanner = new Scanner(System.in);
 
+        System.out.println("Bienvenido al sistema de calculo del IVA");
+
         System.out.println("Escriba el precio de su primer producto.");
         producto1 = scanner.nextDouble();
         System.out.println("Escriba el precio de su segundo producto: ");
